@@ -1,0 +1,26 @@
+[
+    {
+        "image": "../src/assets/images/AddPropertyPAgeImage/add_property_banner.jpg",
+        "title": "Modern Family Home",
+        "trends": "Trends",
+        "longDescription": "This modern family home offers spacious living areas, a state-of-the-art kitchen, and a beautiful garden. Perfect for families looking for a blend of comfort and style.",
+        "date": "September 2 , 2024",
+        "readingTime": "5 min"
+    },
+    {
+        "image": "../src/assets/images/AddPropertyPAgeImage/365706.jpg",
+        "title": "Luxury Apartment",
+        "trends": "Embisms after hour",
+        "longDescription": "Experience luxury living in this upscale apartment located in the heart of the city. Features include a rooftop pool, fitness center, and breathtaking views.",
+        "date": "September 2 , 2024",
+        "readingTime": "7 min"
+    },
+    {
+        "image": "../src/assets/images/AddPropertyPAgeImage/add_property_banner2.jpg",
+        "title": "Cozy Cottage",
+        "trends": "Embisms after hour",
+        "longDescription": "This charming cottage offers a cozy retreat with its rustic decor and peaceful surroundings. Ideal for those seeking a quiet getaway from the hustle and bustle.",
+        "date": "September 2 , 2024",
+        "readingTime": "4 min"
+    }
+]

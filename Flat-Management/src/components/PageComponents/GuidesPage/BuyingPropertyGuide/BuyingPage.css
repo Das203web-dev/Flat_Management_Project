@@ -1,0 +1,75 @@
+/* .diagonal {
+    position: relative;
+    isolation: isolate;
+}
+
+.diagonal::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    background: linear-gradient(45deg, rgb(0, 0, 255), rgb(0, 0, 0));
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    transform: skewY(-3deg);
+}
+
+.diagonal2 {
+    position: relative;
+    isolation: isolate;
+}
+
+.diagonal2::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    background: linear-gradient(45deg, rgb(0, 0, 0), rgb(0, 0, 255));
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    transform: skewY(3deg);
+} */
+
+
+.hero-section {
+    background-size: cover;
+    background-position: center;
+    height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.property-guide-section {
+    background-size: cover;
+    background-position: center;
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.property-guide-content {
+    background: rgba(0, 0, 0, 0.5);
+    padding: 20px;
+    border-radius: 10px;
+    color: white;
+    text-align: center;
+}
+
+.property-guide-content h2 {
+    font-size: 4rem;
+    margin-bottom: 10px;
+}
+
+.property-guide-content h3 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.property-guide-content p {
+    font-size: 1.2rem;
+}

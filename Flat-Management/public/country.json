@@ -1,0 +1,22 @@
+[
+    {
+        "name": "Bangladesh",
+        "flag": "../src/assets/images/flags/Flag_of_Bangladesh.svg.png"
+    },
+    {
+        "name": "India",
+        "flag": "../src/assets/images/flags/flag-india.jpg"
+    },
+    {
+        "name": "America",
+        "flag": "../src/assets/images/flags/flag-america.jpg"
+    },
+    {
+        "name": "Australia",
+        "flag": "../src/assets/images/flags/flag-australia.jpg"
+    },
+    {
+        "name": "Afghanistan",
+        "flag": "../src/assets/images/flags/Flag-Afghanistan.png"
+    }
+]

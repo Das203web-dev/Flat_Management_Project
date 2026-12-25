@@ -1,0 +1,191 @@
+{
+    "locations": [
+        {
+            "type": "rent",
+            "bedrooms": 3,
+            "location": "Mirpur",
+            "address": "123 Mirpur Road",
+            "price": "50000 BDT",
+            "city": "dhaka",
+            "status": "under construction",
+            "propertyType": "penthouse",
+            "category": "residential",
+            "photo": "../src/assets/images/AddPropertyPAgeImage/365706.jpg"
+        },
+        {
+            "type": "sell",
+            "bedrooms": 2,
+            "location": "Uttara",
+            "address": "456 Uttara Avenue",
+            "price": "8000000 BDT",
+            "city": "dhaka",
+            "status": "under construction",
+            "propertyType": "penthouse",
+            "category": "residential",
+            "photo": "../src/assets/images/AddPropertyPAgeImage/365706.jpg"
+        },
+        {
+            "type": "rent",
+            "bedrooms": 2,
+            "location": "Bayazid",
+            "address": "789 Bayazid Street",
+            "price": "30000 BDT",
+            "city": "chittagong",
+            "status": "ready",
+            "category": "residential",
+            "photo": "../src/assets/images/AddPropertyPAgeImage/365706.jpg"
+        },
+        {
+            "type": "sell",
+            "bedrooms": 3,
+            "location": "Panchlaish",
+            "address": "101 Panchlaish Road",
+            "price": "9000000 BDT",
+            "city": "chittagong",
+            "status": "ready",
+            "category": "residential",
+            "photo": "../src/assets/images/AddPropertyPAgeImage/365706.jpg"
+        },
+        {
+            "type": "sell",
+            "bedrooms": 2,
+            "location": "Mohammadpur",
+            "address": "101 Mohammadpur Road",
+            "price": "6000000 BDT",
+            "city": "dhaka",
+            "status": "ready",
+            "propertyType": "room",
+            "category": "residential",
+            "photo": "../src/assets/images/AddPropertyPAgeImage/365706.jpg"
+        },
+        {
+            "type": "rent",
+            "bedrooms": 4,
+            "location": "GEC Circle",
+            "address": "123 GEC Circle",
+            "price": "40000 BDT",
+            "city": "chittagong",
+            "status": "under construction",
+            "propertyType": "building",
+            "category": "commercial",
+            "photo": "../src/assets/images/AddPropertyPAgeImage/365706.jpg"
+        },
+        {
+            "type": "rent",
+            "bedrooms": 2,
+            "location": "Dhanmondi",
+            "address": "123 Dhanmondi Road",
+            "price": "35000 BDT",
+            "city": "dhaka",
+            "status": "under construction",
+            "propertyType": "plaza",
+            "category": "commercial",
+            "photo": "../src/assets/images/AddPropertyPAgeImage/365706.jpg"
+        },
+        {
+            "type": "sale",
+            "bedrooms": 3,
+            "location": "Sylhet Sadar",
+            "address": "345 Sylhet Sadar Road",
+            "price": "10000000 BDT",
+            "city": "sylhet",
+            "status": "under construction",
+            "propertyType": "penthouse",
+            "category": "residential",
+            "photo": "../src/assets/images/AddPropertyPAgeImage/365706.jpg"
+        },
+        {
+            "type": "rent",
+            "bedrooms": 2,
+            "location": "Rajshahi Sadar",
+            "address": "567 Rajshahi Sadar Road",
+            "price": "25000 BDT",
+            "city": "rajshahi",
+            "status": "ready",
+            "propertyType": "penthouse",
+            "category": "residential",
+            "photo": "../src/assets/images/AddPropertyPAgeImage/365706.jpg"
+        },
+        {
+            "type": "sell",
+            "bedrooms": 2,
+            "location": "Rajshahi Sadar",
+            "address": "567 Rajshahi Sadar Road",
+            "price": "25000 BDT",
+            "city": "rajshahi",
+            "status": "ready",
+            "propertyType": "penthouse",
+            "category": "residential",
+            "photo": "../src/assets/images/AddPropertyPAgeImage/365706.jpg"
+        },
+        {
+            "type": "sell",
+            "bedrooms": 2,
+            "location": "Shahjalal University",
+            "address": "123 University Road",
+            "price": "7000000 BDT",
+            "city": "sylhet",
+            "status": "ready",
+            "propertyType": "penthouse",
+            "category": "residential",
+            "photo": "../src/assets/images/AddPropertyPAgeImage/365706.jpg"
+        },
+        {
+            "type": "rent",
+            "bedrooms": 3,
+            "location": "Sonadanga",
+            "address": "456 Sonadanga Road",
+            "price": "40000 BDT",
+            "city": "khulna",
+            "status": "ready",
+            "propertyType": "penthouse",
+            "category": "residential",
+            "photo": "../src/assets/images/AddPropertyPAgeImage/365706.jpg"
+        },
+        {
+            "type": "rent",
+            "bedrooms": 3,
+            "location": "Rupatoli",
+            "address": "789 Rupatoli Road",
+            "price": "10000000 BDT",
+            "city": "barisal",
+            "status": "under construction",
+            "propertyType": "duplex",
+            "category": "residential",
+            "photo": "../src/assets/images/AddPropertyPAgeImage/365706.jpg"
+        },
+        {
+            "type": "sell",
+            "bedrooms": 4,
+            "location": "Rupatoli",
+            "address": "789 Rupatoli Road",
+            "price": "10000000 BDT",
+            "city": "barisal",
+            "propertyType": "duplex",
+            "category": "residential",
+            "photo": "../src/assets/images/AddPropertyPAgeImage/365706.jpg"
+        },
+        {
+            "type": "rent",
+            "bedrooms": 2,
+            "location": "Tajhat Palace",
+            "address": "101 Tajhat Palace Road",
+            "price": "35000 BDT",
+            "city": "rangpur",
+            "propertyType": "apartment",
+            "category": "residential",
+            "photo": "../src/assets/images/AddPropertyPAgeImage/365706.jpg"
+        },
+        {
+            "type": "sell",
+            "bedrooms": 3,
+            "location": "Brahmaputra River",
+            "address": "123 Brahmaputra River Road",
+            "price": "8500000 BDT",
+            "city": "mymensingh",
+            "propertyType": "apartment",
+            "category": "residential",
+            "photo": "../src/assets/images/AddPropertyPAgeImage/365706.jpg"
+        }
+    ]
+}
